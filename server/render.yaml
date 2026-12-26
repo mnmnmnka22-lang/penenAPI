@@ -1,0 +1,19 @@
+# Blueprint для Render.com (Deploy → New → Blueprint). Нужен платный план из-за постоянного диска.
+services:
+  - type: web
+    name: penenapi-catalog
+    runtime: node
+    rootDir: server
+    buildCommand: "true"
+    startCommand: node catalog-server.js
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /data
+    disk:
+      name: catalog-data
+      mountPath: /data
+      sizeGB: 1

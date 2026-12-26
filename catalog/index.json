@@ -1,0 +1,43 @@
+{
+  "themes": [
+    {
+      "id": "rassvet",
+      "name": "Рассвет",
+      "author": "penenAPI",
+      "desc": "Светлая тёплая тема цвета утреннего неба",
+      "bg": "#fff4ea",
+      "a": "#ff7a45",
+      "b": "#ffb36b",
+      "wall": false,
+      "dim": 0.5,
+      "thumb": "thumbs/rassvet.jpg",
+      "pack": "themes/rassvet.penentheme.json"
+    },
+    {
+      "id": "sakura-noch",
+      "name": "Сакура-ночь",
+      "author": "penenAPI",
+      "desc": "Глубокий фиолетовый фон и розовые акценты",
+      "bg": "#150a1d",
+      "a": "#ff7eb6",
+      "b": "#c58bff",
+      "wall": true,
+      "dim": 0.65,
+      "thumb": "thumbs/sakura-noch.jpg",
+      "pack": "themes/sakura-noch.penentheme.json"
+    },
+    {
+      "id": "severnoe-siyanie",
+      "name": "Северное сияние",
+      "author": "penenAPI",
+      "desc": "Тёмная тема с зелёно-голубым свечением",
+      "bg": "#06121a",
+      "a": "#2fe3a5",
+      "b": "#4aa8ff",
+      "wall": true,
+      "dim": 0.62,
+      "thumb": "thumbs/severnoe-siyanie.jpg",
+      "pack": "themes/severnoe-siyanie.penentheme.json"
+    }
+  ]
+}

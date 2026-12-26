@@ -1,0 +1,14 @@
+{
+  "name": "penenapi",
+  "version": "2.4.0",
+  "description": "penenAPI — клиент для нейросетей: чат, изображения, видео, файлы, приложения",
+  "main": "src/main.js",
+  "license": "MIT",
+  "scripts": {
+    "sync": "node scripts/sync-ui.js",
+    "start": "node scripts/sync-ui.js && electron .",
+    "pack": "node scripts/sync-ui.js && node scripts/pack.mjs && node scripts/patch-icon.mjs"
+  },
+  "dependencies": { "uiohook-napi": "1.5.4" },
+  "devDependencies": { "electron": "33.4.11", "@electron/packager": "^18.3.0", "resedit": "^2.0.0" }
+}
